@@ -97,32 +97,6 @@ The network consists of:
 
 ---
 
-# 📂 Project Structure
-
-```text
-TECHNOVA-ENTERPRISE-NETWORK
-│
-├── TechNova_Enterprise_Network.pkt
-│
-├── Project_Report.pdf
-│
-├── Configuration
-│   └── router-configuration.txt
-│
-├── Screenshots
-│   ├── 01-Network-Topology.png
-│   ├── 02-Router-Interfaces.png
-│   ├── 03-Routing-Table.png
-│   ├── 04-DHCP-Pools.png
-│   ├── 05-DHCP-Bindings.png
-│   ├── 06-Interdepartment-Ping.png
-│   ├── 07-DNS-Test.png
-│   └── 08-TechNova-Website.png
-│
-└── README.md
-```
-
----
 
 # 🌐 Network Addressing Scheme
 
